@@ -10,6 +10,7 @@ reef <- matrix(0, nrow= 5, ncol = 5)
 
 #Placing new random coral function
 reef <- Place_random_coral(8)
+reef
 
 #=====
 #random_coral <- sample(1:25, size = 8)
